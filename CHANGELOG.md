@@ -1,3 +1,9 @@
+# 0.4.9
+
+Updated the Paradox Mods thumbnail.
+
+Paradox Mods 썸네일을 교체했습니다.
+
 # 0.4.8
 
 English
